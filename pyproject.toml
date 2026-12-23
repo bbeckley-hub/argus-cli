@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "argus-cli"
+version = "0.1.0"
+description = "Unified orchestrator for the ARGUS ESKAPE pathogen surveillance CLI family"
+readme = {file = "README.md", content-type = "text/markdown"}
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+    {name = "Brown Beckley", email = "brownbeckley94@gmail.com"},
+]
+keywords = [
+    "bioinformatics", "genomics", "surveillance", "eskape",
+    "antimicrobial-resistance", "amr", "pathogen", "cli",
+    "argus", "staphylococcus-aureus", "escherichia-coli",
+    "pseudomonas-aeruginosa", "acinetobacter-baumannii",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+
+# ARGUS-CLI is a pure orchestrator — no runtime dependencies.
+dependencies = []
+
+[project.optional-dependencies]
+# Install all released species CLIs in one shot (~50 MB including bundled data)
+all = [
+    "saurus-cli",
+    "eclipse-cli",
+    "pseuda-cli",
+    "abyss-db-cli",
+]
+saurus  = ["saurus-cli"]
+eclipse = ["eclipse-cli"]
+pseuda  = ["pseuda-cli"]
+abyss   = ["abyss-db-cli"]
+
+dev = [
+    "build>=1.0",
+    "twine>=5.0",
+    "pytest>=7.0",
+]
+
+[project.scripts]
+argus = "argus_cli:main"
+
+[project.urls]
+Homepage       = "https://argus-db.org/"
+Documentation  = "https://argus-db.org/cli/"
+Repository     = "https://github.com/bbeckley-hub/argus-cli"
+"Bug Tracker"  = "https://github.com/bbeckley-hub/argus-cli/issues"
+Changelog      = "https://github.com/bbeckley-hub/argus-cli/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+py-modules = ["argus_cli"]
+

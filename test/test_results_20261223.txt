@@ -1,0 +1,427 @@
+========================================================================
+ARGUS-CLI Test Results
+========================================================================
+argus_cli version: 0.1.0
+Python:            3.14.3
+Executable:        /home/linuxbrew/.linuxbrew/opt/python@3.14/bin/python3.14
+Platform:          linux
+Generated:         2026-12-23T19:42:21
+Repo root:         /home/brown-beckley/argus-cli
+========================================================================
+
+========================================================================
+  0. Patch status check (run patch_argus_cli.py if any fail)
+========================================================================
+  [PASS] _parse_version_tuple exists (Bug 4a applied)
+  [PASS] _version_at_least exists (Bug 4a applied)
+  [PASS] Bug 3 applied (sars does not resolve to saurus)
+  [PASS] Bug 2 applied (PIPX_HOME does not force pipx)
+  [PASS] Bug 7 applied (data_genomes in status)
+
+========================================================================
+  1. Module metadata
+========================================================================
+  [PASS] __version__ exists
+  [PASS] __version__ is non-empty string
+  [PASS] __author__ exists
+  [PASS] __affiliation__ exists
+  [PASS] __license__ exists
+  [PASS] WEB_URL is https
+  [PASS] GITHUB_URL is https
+  [PASS] GITHUB_ISSUES is https
+  [PASS] DATA_URL is https
+  [PASS] WEB_URL points to argus-db.org
+
+========================================================================
+  2. SPECIES_REGISTRY integrity
+========================================================================
+  [PASS] registry has 7 species
+  [PASS] registry includes 'saurus'
+  [PASS] registry includes 'eclipse'
+  [PASS] registry includes 'pseuda'
+  [PASS] registry includes 'abyss'
+  [PASS] registry includes 'kleos'
+  [PASS] registry includes 'empire'
+  [PASS] registry includes 'entropy'
+  [PASS] 4 species are released
+  [PASS] 3 species are planned
+  [PASS] released species set
+  [PASS] planned species set
+  [PASS] saurus has 'name'
+  [PASS] saurus has 'pathogen'
+  [PASS] saurus has 'pathogen_short'
+  [PASS] saurus has 'distribution'
+  [PASS] saurus has 'console_script'
+  [PASS] saurus has 'emoji'
+  [PASS] saurus has 'status'
+  [PASS] saurus has 'web'
+  [PASS] eclipse has 'name'
+  [PASS] eclipse has 'pathogen'
+  [PASS] eclipse has 'pathogen_short'
+  [PASS] eclipse has 'distribution'
+  [PASS] eclipse has 'console_script'
+  [PASS] eclipse has 'emoji'
+  [PASS] eclipse has 'status'
+  [PASS] eclipse has 'web'
+  [PASS] pseuda has 'name'
+  [PASS] pseuda has 'pathogen'
+  [PASS] pseuda has 'pathogen_short'
+  [PASS] pseuda has 'distribution'
+  [PASS] pseuda has 'console_script'
+  [PASS] pseuda has 'emoji'
+  [PASS] pseuda has 'status'
+  [PASS] pseuda has 'web'
+  [PASS] abyss has 'name'
+  [PASS] abyss has 'pathogen'
+  [PASS] abyss has 'pathogen_short'
+  [PASS] abyss has 'distribution'
+  [PASS] abyss has 'console_script'
+  [PASS] abyss has 'emoji'
+  [PASS] abyss has 'status'
+  [PASS] abyss has 'web'
+  [PASS] kleos has 'name'
+  [PASS] kleos has 'pathogen'
+  [PASS] kleos has 'pathogen_short'
+  [PASS] kleos has 'distribution'
+  [PASS] kleos has 'console_script'
+  [PASS] kleos has 'emoji'
+  [PASS] kleos has 'status'
+  [PASS] kleos has 'web'
+  [PASS] empire has 'name'
+  [PASS] empire has 'pathogen'
+  [PASS] empire has 'pathogen_short'
+  [PASS] empire has 'distribution'
+  [PASS] empire has 'console_script'
+  [PASS] empire has 'emoji'
+  [PASS] empire has 'status'
+  [PASS] empire has 'web'
+  [PASS] entropy has 'name'
+  [PASS] entropy has 'pathogen'
+  [PASS] entropy has 'pathogen_short'
+  [PASS] entropy has 'distribution'
+  [PASS] entropy has 'console_script'
+  [PASS] entropy has 'emoji'
+  [PASS] entropy has 'status'
+  [PASS] entropy has 'web'
+  [PASS] saurus has min_version
+  [PASS] saurus has repo URL
+  [PASS] eclipse has min_version
+  [PASS] eclipse has repo URL
+  [PASS] pseuda has min_version
+  [PASS] pseuda has repo URL
+  [PASS] abyss has min_version
+  [PASS] abyss has repo URL
+  [PASS] saurus web URL is https
+  [PASS] eclipse web URL is https
+  [PASS] pseuda web URL is https
+  [PASS] abyss web URL is https
+  [PASS] kleos web URL is https
+  [PASS] empire web URL is https
+  [PASS] entropy web URL is https
+  [PASS] saurus distribution
+  [PASS] eclipse distribution
+  [PASS] pseuda distribution
+  [PASS] abyss distribution
+  [PASS] saurus console_script
+  [PASS] eclipse console_script
+  [PASS] pseuda console_script
+  [PASS] abyss console_script
+
+========================================================================
+  3. SPECIES_ALIASES
+========================================================================
+  [PASS] non-empty
+  [FAIL] has ≥ 20 aliases
+          only 19
+  [PASS] alias 'sarus' → real species
+  [PASS] alias 'sauros' → real species
+  [PASS] alias 'saur' → real species
+  [PASS] alias 'saurs' → real species
+  [PASS] alias 'eclips' → real species
+  [PASS] alias 'eclpse' → real species
+  [PASS] alias 'ecplise' → real species
+  [PASS] alias 'pseud' → real species
+  [PASS] alias 'pseudda' → real species
+  [PASS] alias 'pseuda' → real species
+  [PASS] alias 'abys' → real species
+  [PASS] alias 'abis' → real species
+  [PASS] alias 'abiss' → real species
+  [PASS] alias 'cleos' → real species
+  [PASS] alias 'kleo' → real species
+  [PASS] alias 'empir' → real species
+  [PASS] alias 'emprie' → real species
+  [PASS] alias 'entrop' → real species
+  [PASS] alias 'entrophy' → real species
+  [PASS] alias 'sarus' → 'saurus'
+  [PASS] alias 'ecplise' → 'eclipse'
+  [PASS] alias 'pseud' → 'pseuda'
+  [PASS] alias 'abys' → 'abyss'
+
+========================================================================
+  4. SPECIES_WEB_MAP
+========================================================================
+  [PASS] has 7 entries
+  [PASS] has 'saurus'
+  [PASS] URL for 'saurus' is https
+  [PASS] has 'eclipse'
+  [PASS] URL for 'eclipse' is https
+  [PASS] has 'pseuda'
+  [PASS] URL for 'pseuda' is https
+  [PASS] has 'abyss'
+  [PASS] URL for 'abyss' is https
+  [PASS] has 'kleos'
+  [PASS] URL for 'kleos' is https
+  [PASS] has 'empire'
+  [PASS] URL for 'empire' is https
+  [PASS] has 'entropy'
+  [PASS] URL for 'entropy' is https
+
+========================================================================
+  5. QUOTES and FUN_FACTS
+========================================================================
+  [PASS] QUOTES has ≥ 10 entries
+  [PASS] FUN_FACTS has ≥ 5 entries
+  [PASS] quote is a (text, author) 2-tuple
+  [PASS] quote is a (text, author) 2-tuple
+  [PASS] quote is a (text, author) 2-tuple
+  [PASS] quote is a (text, author) 2-tuple
+  [PASS] quote is a (text, author) 2-tuple
+  [PASS] quote is a (text, author) 2-tuple
+  [PASS] quote is a (text, author) 2-tuple
+  [PASS] quote is a (text, author) 2-tuple
+  [PASS] quote is a (text, author) 2-tuple
+  [PASS] quote is a (text, author) 2-tuple
+  [PASS] quote is a (text, author) 2-tuple
+  [PASS] quote is a (text, author) 2-tuple
+  [PASS] quote is a (text, author) 2-tuple
+  [PASS] quote is a (text, author) 2-tuple
+  [PASS] all quote texts are non-empty strings
+  [PASS] all quote authors are non-empty strings
+  [PASS] all facts are non-empty strings
+
+========================================================================
+  6. _resolve_species — exact, alias, fuzzy, rejection
+========================================================================
+  [PASS] exact 'saurus'
+  [PASS] exact 'eclipse'
+  [PASS] exact 'pseuda'
+  [PASS] exact 'abyss'
+  [PASS] exact 'kleos'
+  [PASS] exact 'empire'
+  [PASS] exact 'entropy'
+  [PASS] 'SAURUS' → saurus
+  [PASS] 'Eclipse' → eclipse
+  [PASS] ' saurus ' → saurus
+  [PASS] alias 'sarus' → saurus
+  [PASS] alias 'ecplise' → eclipse
+  [PASS] alias 'pseud' → pseuda
+  [PASS] alias 'abys' → abyss
+  [PASS] fuzzy 'saurs' → saurus
+  [PASS] fuzzy 'sauru' → saurus
+  [PASS] Bug 3: 'sars' → None
+  [PASS] Bug 3: 'SARS' → None
+  [PASS] garbage → None
+  [PASS] empty string → None
+
+========================================================================
+  7. _parse_version_tuple + _version_at_least
+========================================================================
+  [PASS] '0.4.1' → (0, 4, 1)
+  [PASS] 'v1.0.0' → (1, 0, 0)
+  [PASS] '2.3' → (2, 3)
+  [PASS] '0.4.1rc1' → (0, 4, 1)
+  [PASS] '' → None
+  [PASS] None → None
+  [PASS] 0.4.1 ≥ 0.4.1
+  [PASS] 0.4.0 ≥ 0.4.1
+  [PASS] 0.5.0 ≥ 0.4.1
+  [PASS] 1.0.0 ≥ 0.4.1
+  [PASS] None ≥ 0.4.1 (can't tell, don't block)
+  [PASS] any ≥ None (no requirement)
+  [PASS] None ≥ None
+
+========================================================================
+  8. _detect_installer — env vars must not affect detection
+========================================================================
+  [PASS] returns a known installer
+  [PASS] Bug 2: PIPX_HOME env does NOT force pipx
+  [PASS] UV_TOOL_DIR env does NOT force uv
+
+========================================================================
+  9. _pip_install_command — command per installer
+========================================================================
+  [PASS] pip → pip install --upgrade
+  [PASS] pipx → pipx inject argus-cli
+  [PASS] uv → uv tool install --with
+  [PASS] conda → pip install --upgrade
+
+========================================================================
+  10. _find_console_script
+========================================================================
+  [PASS] finds 'ls' on PATH
+  [PASS] nonexistent → None
+
+========================================================================
+  11. _package_version
+========================================================================
+  [PASS] finds version of 'pip'
+  [PASS] 'pip' version is a string
+  [PASS] nonexistent package → None
+
+========================================================================
+  12. _parse_data_version — path vs genome count (Bug 7)
+========================================================================
+  [PASS] eclipse: version extracted
+  [PASS] eclipse: location extracted
+  [PASS] eclipse: genomes is None
+  [PASS] pseuda: version extracted
+  [PASS] Bug 7: genome count in genomes slot
+  [PASS] Bug 7: genome count NOT in location slot
+  [PASS] no version → all None
+
+========================================================================
+  13. Flag promotion in cmd_dispatch (mocked subprocess)
+========================================================================
+  [PASS] Bug 1: -o=file.txt preserved
+  [PASS] -o path preserved
+  [PASS] multi-letter -st=131 → --st=131
+  [PASS] multi-letter -st 131 → --st 131
+  [PASS] -q single letter preserved
+  [PASS] --st 131 unchanged
+  [PASS] bare word 'st 131' → --st 131
+  [PASS] --output path unchanged
+
+========================================================================
+  14. cmd_dispatch error handling
+========================================================================
+  [PASS] unknown species → exit 1
+  [PASS] unknown species → error message
+  [PASS] species not installed → exit 1
+  [PASS] species not installed → install hint
+
+========================================================================
+  15. Species typo tolerance end-to-end
+========================================================================
+  [PASS] typo 'ecplise' dispatches eclipse
+  [PASS] Bug 3: 'sars' rejected
+
+========================================================================
+  16. cmd_version
+========================================================================
+  [PASS] returns 0
+  [PASS] includes ARGUS-CLI
+  [PASS] includes version info
+
+========================================================================
+  17. cmd_about
+========================================================================
+  [PASS] returns 0
+  [PASS] includes author
+  [PASS] includes links
+
+========================================================================
+  18. cmd_examples
+========================================================================
+  [PASS] returns 0
+  [PASS] includes species
+  [PASS] includes argus commands
+
+========================================================================
+  19. cmd_doctor
+========================================================================
+  [PASS] returns 0
+  [PASS] includes installer info
+  [PASS] includes environment info
+
+========================================================================
+  20. print_help
+========================================================================
+  [PASS] returns 0
+  [PASS] mentions list
+  [PASS] mentions install
+  [PASS] mentions species dispatch
+
+========================================================================
+  21. print_banner
+========================================================================
+  [PASS] no crash when quiet=False
+  [PASS] quiet=True → empty output
+
+========================================================================
+  22. print_fun_fact
+========================================================================
+  [PASS] no crash
+
+========================================================================
+  23. cmd_list
+========================================================================
+  [PASS] 0 installed → returns 0
+  [PASS] shows species table header
+  [PASS] 2 installed → returns 0
+  [PASS] shows '2 of 4' or '2/4'
+  [PASS] all 4 installed → returns 0
+  [PASS] shows 'all 4' or '4 of 4'
+
+========================================================================
+  24. cmd_install --dry-run
+========================================================================
+  [PASS] single species dry-run → returns 0
+  [PASS] mentions eclipse-cli
+  [PASS] --all dry-run → returns 0
+  [PASS] unknown species → exit 1
+  [PASS] --all + species → exit 1
+  [PASS] no args → exit 1
+
+========================================================================
+  25. cmd_init --dry-run
+========================================================================
+  [PASS] --all dry-run (2 installed) → returns 0
+  [PASS] unknown species → exit 1
+  [PASS] --all + species → exit 1
+  [PASS] --all (0 installed) → exit 1
+
+========================================================================
+  26. main() — top-level entry point
+========================================================================
+  [PASS] main([]) → 0
+  [PASS] main([]) prints help
+  [PASS] main(['version']) → 0
+  [PASS] prints ARGUS-CLI
+  [PASS] main(['help']) → 0
+  [PASS] shows commands
+  [PASS] main(['examples']) → 0
+  [PASS] shows species
+  [PASS] main(['about']) → 0
+  [PASS] main(['doctor']) → 0
+  [PASS] main(['list']) → 0
+  [PASS] main(['notacommand']) → 1
+  [PASS] main(['quote']) → 0
+  [PASS] main(['fact']) → 0
+  [PASS] main(['-list']) strips dash
+
+========================================================================
+  27. Color support
+========================================================================
+  [PASS] StringIO (non-TTY) → False
+  [PASS] NO_COLOR → False even on TTY
+
+========================================================================
+  28. _Palette class
+========================================================================
+  [PASS] enabled RED = ANSI
+  [PASS] enabled RESET = ANSI
+  [PASS] enabled BOLD = ANSI
+  [PASS] disabled RED = ''
+  [PASS] disabled RESET = ''
+  [PASS] disabled BOLD = ''
+  [PASS] unknown attr → ''
+  [PASS] unknown attr → '' (enabled)
+
+========================================================================
+  TOTAL:  291
+  PASS:   290
+  FAIL:   1
+========================================================================
+
+  ✗ 1 TEST(S) FAILED
+  Review the FAIL lines above.
