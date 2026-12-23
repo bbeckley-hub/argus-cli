@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "argus-cli"
+name = "argus-db-cli"
 version = "0.1.0"
 description = "Unified orchestrator for the ARGUS ESKAPE pathogen surveillance CLI family"
 readme = {file = "README.md", content-type = "text/markdown"}

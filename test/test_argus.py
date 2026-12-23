@@ -377,8 +377,8 @@ def test_pip_install_command():
 
     with patch("argus_cli._detect_installer", return_value="pipx"):
         cmd = pic("eclipse-cli")
-        check("pipx → pipx inject argus-cli",
-              cmd[0] == "pipx" and "inject" in cmd and "argus-cli" in cmd,
+        check("pipx → pipx inject argus-db-cli",
+              cmd[0] == "pipx" and "inject" in cmd and "argus-db-cli" in cmd,
               f"got {cmd!r}")
 
     with patch("argus_cli._detect_installer", return_value="uv"):

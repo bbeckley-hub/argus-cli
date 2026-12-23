@@ -141,7 +141,7 @@ Species data releases are documented in each species CLI's own changelog, not he
 
 - **Source:** https://github.com/bbeckley-hub/argus-cli
 - **Issues:** https://github.com/bbeckley-hub/argus-cli/issues
-- **PyPI:** https://pypi.org/project/argus-cli/
+- **PyPI:** https://pypi.org/project/argus-db-cli/
 - **ARGUS umbrella:** https://argus-db.org/
 - **Data releases:** https://github.com/bbeckley-hub/argus-data
 - **Species CLI repos:**

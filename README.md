@@ -2,8 +2,8 @@
 
 **One CLI for the ESKAPE pathogens — 600,000+ genome accessions across four released species.**
 
-[![PyPI](https://img.shields.io/pypi/v/argus-cli.svg)](https://pypi.org/project/argus-cli/)
-[![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://pypi.org/project/argus-cli/)
+[![PyPI](https://img.shields.io/pypi/v/argus-db-cli.svg)](https://pypi.org/project/argus-db-cli/)
+[![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://pypi.org/project/argus-db-cli/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/bbeckley-hub/argus-cli/blob/main/LICENSE)
 
 ARGUS-CLI is the unified orchestrator for the [ARGUS initiative](https://argus-db.org/): a family of independent, species-optimised command-line interfaces covering the WHO priority ESKAPE pathogens.
@@ -33,19 +33,19 @@ Each species CLI is also a standalone package with its own website, data release
 ### pip
 
 ```bash
-pip install argus-cli
+pip install argus-db-cli
 ```
 
 ### uv
 
 ```bash
-uv tool install argus-cli
+uv tool install argus-db-cli
 ```
 
 ### pipx
 
 ```bash
-pipx install argus-cli
+pipx install argus-db-cli
 ```
 
 ### conda
@@ -53,7 +53,7 @@ pipx install argus-cli
 `argus-cli` is not on bioconda yet, and neither are the species CLIs (their recipes are pending). Inside a conda environment, install them via pip:
 
 ```bash
-pip install argus-cli
+pip install argus-db-cli
 pip install saurus-cli eclipse-cli pseuda-cli abyss-db-cli
 ```
 
@@ -121,7 +121,7 @@ Install one or more species CLIs. ARGUS detects the installer that owns the curr
 | Detected installer | Command emitted |
 |---|---|
 | `pip` / `conda` | `pip install --upgrade <distribution>` |
-| `pipx` | `pipx inject argus-cli <distribution>` |
+| `pipx` | `pipx inject argus-db-cli <distribution>` |
 | `uv` | `uv tool install --with <distribution> argus-cli` |
 
 ```bash
@@ -282,7 +282,7 @@ argus abyss --examples
 
 For a query to reproduce byte-for-byte across machines you need three things pinned:
 
-1. **ARGUS-CLI version** — `pip install argus-cli==0.1.0`
+1. **ARGUS-CLI version** — `pip install argus-db-cli==0.1.0`
 2. **Species CLI version** — `argus install eclipse` tracks the latest; pin with `pip install eclipse-cli==0.1.0`
 3. **Data version** — `argus init eclipse -v 1.0.0`
 
@@ -301,7 +301,7 @@ The full chain — orchestrator, species CLI, data bundle, query config — is t
 | | Species CLI (`eclipse`, `saurus`, …) | ARGUS-CLI (`argus`) |
 |---|---|---|
 | Data | Bundled in the wheel | Not bundled — dispatches |
-| Install | `pip install eclipse-cli` | `pip install argus-cli` + `argus install eclipse` |
+| Install | `pip install eclipse-cli` | `pip install argus-db-cli` + `argus install eclipse` |
 | Query | `eclipse --st 131 --count` | `argus eclipse --st 131 --count` |
 | Refresh | `eclipse init` | `argus init eclipse` |
 | When to use | You work on one species | You need multiple species in one script |

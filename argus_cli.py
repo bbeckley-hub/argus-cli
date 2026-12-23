@@ -384,9 +384,9 @@ def _detect_installer() -> str:
 def _pip_install_command(distribution: str) -> list:
     installer = _detect_installer()
     if installer == "pipx":
-        return ["pipx", "inject", "argus-cli", distribution]
+        return ["pipx", "inject", "argus-db-cli", distribution]
     if installer == "uv":
-        return ["uv", "tool", "install", "--with", distribution, "argus-cli"]
+        return ["uv", "tool", "install", "--with", distribution, "argus-db-cli"]
     if installer == "conda":
         return ["pip", "install", "--upgrade", distribution]
     return [sys.executable, "-m", "pip", "install", "--upgrade", distribution]
@@ -777,7 +777,7 @@ def cmd_about(args) -> int:
     {C.CYAN}📖  CLI repo:{C.RESET}         {GITHUB_URL}
     {C.CYAN}🐛  Report bugs:{C.RESET}      {GITHUB_ISSUES}
     {C.CYAN}🗃  Data releases:{C.RESET}    {DATA_URL}
-    {C.CYAN}📦  PyPI:{C.RESET}             https://pypi.org/project/argus-cli/
+    {C.CYAN}📦  PyPI:{C.RESET}             https://pypi.org/project/argus-db-cli/
 
 {C.GOLD}{C.BOLD}  🧠  Fun fact{C.RESET}
 {C.GRAY}  ─────────────────────────────────────────────────────────────{C.RESET}
