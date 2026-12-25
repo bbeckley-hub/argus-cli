@@ -1,10 +1,9 @@
 # ARGUS-CLI
 
 **One CLI for the ESKAPE pathogens — 600,000+ genome accessions across four released species.**
-
 [![PyPI](https://img.shields.io/pypi/v/argus-db-cli.svg)](https://pypi.org/project/argus-db-cli/)
-[![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://pypi.org/project/argus-db-cli/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/bbeckley-hub/argus-cli/blob/main/LICENSE)
+[![PyPI Downloads](https://img.shields.io/pypi/dm/argus-db-cli.svg)](https://pypi.org/project/argus-db-cli/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ARGUS-CLI is the unified orchestrator for the [ARGUS initiative](https://argus-db.org/): a family of independent, species-optimised command-line interfaces covering the WHO priority ESKAPE pathogens.
 
